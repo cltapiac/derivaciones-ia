@@ -1,0 +1,9 @@
+DATOS 100 % FICTICIOS. No corresponden a personas, pacientes, notas ni registros reales.
+Problema 6: Derivaciones, clasificar y priorizar con IA.
+derivaciones.csv: 120 textos de derivación ficticios (entre 40 y 150 palabras) con su edad_rango. Hay 40 con etiqueta y 80 sin ella. 10 de los 120 traen un teléfono, correo, RUT o nombre inventado a propósito, para probar que se ocultan (los RUT tienen dígito verificador inválido; los teléfonos y correos no existen).
+etiquetas.csv: especialidad, urgencia y senal_de_alarma (si/no) de las 40 etiquetadas (8 Urgentes, 14 Preferentes, 18 Regulares).
+guia_urgencia.md: la regla de ejemplo con que se etiquetó.
+formato_salida.md: el CSV de salida que la herramienta de evaluación sabe leer.
+Hay casos donde una regla simple de palabras clave se equivoca (síntomas negados, urgentes sin la palabra típica).
+Las 80 sin etiqueta sirven para probar tu componente: no se entrega respuesta oficial.
+Los códigos DER-### son inventados.

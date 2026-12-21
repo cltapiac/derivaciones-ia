@@ -1,0 +1,41 @@
+derivacion_id,especialidad,urgencia,senal_de_alarma
+DER-004,Traumatología,Regular,no
+DER-006,Gastroenterología,Urgente,si
+DER-007,Gastroenterología,Preferente,no
+DER-014,Dermatología,Regular,no
+DER-015,Traumatología,Urgente,si
+DER-018,Otra,Regular,no
+DER-021,Salud mental,Regular,no
+DER-024,Traumatología,Preferente,no
+DER-027,Gastroenterología,Urgente,si
+DER-028,Salud mental,Regular,no
+DER-033,Dermatología,Regular,no
+DER-036,Otra,Preferente,no
+DER-038,Otra,Preferente,si
+DER-040,Cardiología,Urgente,si
+DER-042,Dermatología,Preferente,no
+DER-046,Cardiología,Preferente,no
+DER-047,Dermatología,Regular,no
+DER-050,Salud mental,Urgente,si
+DER-052,Otra,Regular,no
+DER-057,Cardiología,Regular,no
+DER-058,Gastroenterología,Regular,si
+DER-059,Cardiología,Regular,no
+DER-060,Dermatología,Urgente,si
+DER-065,Traumatología,Preferente,no
+DER-074,Traumatología,Regular,no
+DER-081,Traumatología,Regular,no
+DER-082,Cardiología,Urgente,si
+DER-085,Salud mental,Preferente,no
+DER-087,Gastroenterología,Preferente,si
+DER-089,Traumatología,Urgente,si
+DER-096,Traumatología,Preferente,no
+DER-100,Cardiología,Preferente,no
+DER-103,Salud mental,Preferente,no
+DER-106,Cardiología,Regular,no
+DER-109,Dermatología,Preferente,no
+DER-113,Gastroenterología,Regular,no
+DER-114,Otra,Regular,no
+DER-117,Gastroenterología,Regular,no
+DER-119,Traumatología,Regular,no
+DER-120,Cardiología,Preferente,no

@@ -1,0 +1,121 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Regular,Regular para Cardiología: «control de rutina». Control anual por antecedente familiar.,0.7
+DER-002,Otra,Regular,Regular para Otra: «Evaluación de rinitis». Tamizaje para condición estable.,0.7
+DER-003,Salud mental,Regular,Regular para Salud mental: «consulta por técnicas de manejo». Molestia emocional estable.,0.7
+DER-004,Traumatología,Regular,Regular para Traumatología: «sin dolor y con buena movilidad». Control postoperatorio estable.,0.95
+DER-005,Otra,Revisión humana,Revisión humana: el modelo propone Urgente sin palabra de alarma reconocida. Texto: «mareos con zumbido en el oído izquierdo».,0.95
+DER-006,Gastroenterología,Urgente,Urgente para Gastroenterología: «vómitos con sangre». Sangrado digestivo grave.,0.95
+DER-007,Gastroenterología,Preferente,Preferente para Gastroenterología: «Dificultad progresiva para tragar». Disfagia que limita la vida diaria.,0.9
+DER-008,Cardiología,Regular,Regular para Cardiología: «Control anual». Seguimiento regular de condición estable.,0.95
+DER-009,Dermatología,Revisión humana,Revisión humana: texto sin pistas claras y modelo poco seguro. Texto: «Verrugas en las manos».,0.7
+DER-010,Salud mental,Urgente,Urgente para Salud mental: «ideas de quitarse la vida». Ideas de suicidio con plan.,0.95
+DER-011,Cardiología,Regular,Regular para Cardiología: «control de rutina». Control anual por antecedente familiar.,0.7
+DER-012,Salud mental,Regular,Regular para Salud mental: «sin cambios recientes». Control estable de condición.,0.95
+DER-013,Cardiología,Regular,Regular para Cardiología: «Solicita certificado». Control médico para certificación.,0.6
+DER-014,Dermatología,Revisión humana,Revisión humana: texto sin pistas claras y modelo poco seguro. Texto: «Verrugas en las manos».,0.7
+DER-015,Traumatología,Urgente,Urgente para Traumatología: «Fractura expuesta de tibia». Daño grave en horas o días.,0.95
+DER-016,Traumatología,Preferente,Preferente para Traumatología: «Dolor de hombro persistente». Síntomas que limitan la vida diaria.,0.9
+DER-017,Salud mental,Regular,Regular para Salud mental: «sin cambios recientes». Control estable de condición.,0.95
+DER-018,Otra,Regular,Regular para Otra: «Evaluación de rinitis». Tamizaje para condición estable.,0.7
+DER-019,Dermatología,Regular,"Regular para Dermatología: «Control de dermatitis atópica estable con crema, sin brotes recientes». Tamizaje de condición estable.",0.95
+DER-020,Otra,Preferente,Preferente para Otra: «dificultad leve para tragar». Cambios en la función endocrina.,0.9
+DER-021,Salud mental,Regular,Regular para Salud mental: «sin cambios recientes». Control estable de condición.,0.95
+DER-022,Dermatología,Regular,Regular para Dermatología: «evaluar tratamiento». Molestia estética sin alarma.,0.6
+DER-023,Dermatología,Urgente,Urgente para Dermatología: «Erupción extensa con fiebre alta». Síntomas de alarma en piel y mucosas.,0.95
+DER-024,Traumatología,Preferente,Preferente para Traumatología: «bloqueo al caminar». Lesión de menisco con síntomas.,0.95
+DER-025,Gastroenterología,Regular,Regular para Gastroenterología: «Control de colon irritable». Tamizaje regular para condición estable.,0.95
+DER-026,Cardiología,Urgente,Urgente para Cardiología: «Desmayo súbito esta mañana con palpitaciones intensas». Síntomas de riesgo vital.,0.95
+DER-027,Gastroenterología,Urgente,Urgente para Gastroenterología: «Deposiciones negras y mareos». Sangrado digestivo grave con síntomas.,0.95
+DER-028,Salud mental,Regular,Regular para Salud mental: «consulta por técnicas de manejo». Molestia emocional estable.,0.7
+DER-029,Gastroenterología,Regular,Regular para Gastroenterología: «Control de colon irritable». Tamizaje regular para condición estable.,0.95
+DER-030,Salud mental,Preferente,Preferente para Salud mental: «Ánimo bajo y poco sueño». Dificultades emocionales que afectan la vida diaria.,0.9
+DER-031,Salud mental,Preferente,Preferente para Salud mental: «Crisis de angustia cada semana». Síntomas que limitan la vida diaria.,0.9
+DER-032,Salud mental,Regular,Regular para Salud mental: «consulta por técnicas de manejo». Molestia emocional estable.,0.7
+DER-033,Dermatología,Regular,"Regular para Dermatología: «Control de dermatitis atópica estable con crema, sin brotes recientes». Tamizaje de condición estable.",0.95
+DER-034,Gastroenterología,Urgente,Urgente para Gastroenterología: «vómitos con sangre». Sangrado digestivo grave.,0.95
+DER-035,Traumatología,Urgente,Urgente para Traumatología: «Fractura expuesta de tibia». Daño grave en horas o días.,0.95
+DER-036,Otra,Preferente,Preferente para Otra: «dificultad leve para tragar». Cambios en la función endocrina.,0.9
+DER-037,Traumatología,Preferente,Preferente para Traumatología: «bloqueo al caminar». Lesión de menisco con síntomas.,0.95
+DER-038,Otra,Revisión humana,Revisión humana: el modelo propone Urgente sin palabra de alarma reconocida. Texto: «mareos con zumbido en el oído izquierdo».,0.95
+DER-039,Gastroenterología,Urgente,Urgente para Gastroenterología: «Deposiciones negras y mareos». Sangrado digestivo grave con síntomas.,0.95
+DER-040,Cardiología,Urgente,Urgente para Cardiología: «dolor torácico opresivo». Síntomas de riesgo vital.,0.95
+DER-041,Traumatología,Regular,Regular para Traumatología: «Control posoperatorio». Seguimiento postoperatorio estable.,0.95
+DER-042,Dermatología,Preferente,Preferente para Dermatología: «no responde al tratamiento tópico». Psoriasis persistente que limita la vida diaria.,0.9
+DER-043,Cardiología,Urgente,Urgente para Cardiología: «Desmayo súbito esta mañana con palpitaciones intensas». Síntomas de riesgo vital.,0.95
+DER-044,Gastroenterología,Regular,Regular para Gastroenterología: «solicita colonoscopía». Control preventivo de salud.,0.95
+DER-045,Otra,Regular,Regular para Otra: «control de la vista». Tamizaje o certificado.,0.95
+DER-046,Cardiología,Revisión humana,Revisión humana: el modelo propone Urgente sin palabra de alarma reconocida. Texto: «Soplo cardíaco nuevo».,0.95
+DER-047,Dermatología,Regular,Regular para Dermatología: «evaluar tratamiento». Molestia estética sin alarma.,0.6
+DER-048,Cardiología,Preferente,Preferente para Cardiología: «palpitaciones frecuentes». Síntomas cardíacos persistentes.,0.9
+DER-049,Traumatología,Preferente,Preferente para Traumatología: «Dolor lumbar con irradiación». Síntomas que limitan la vida diaria.,0.6
+DER-050,Salud mental,Urgente,Urgente para Salud mental: «ideas de quitarse la vida». Ideas de suicidio con plan.,0.95
+DER-051,Gastroenterología,Preferente,Preferente para Gastroenterología: «Dolor abdominal recurrente». Síntomas persistentes que cambian.,0.9
+DER-052,Otra,Regular,Regular para Otra: «Control anual». Seguimiento de condición estable.,0.6
+DER-053,Gastroenterología,Preferente,Preferente para Gastroenterología: «Dificultad progresiva para tragar». Disfagia que limita la vida diaria.,0.9
+DER-054,Gastroenterología,Preferente,Preferente para Gastroenterología: «Dolor abdominal recurrente». Síntomas persistentes que cambian.,0.9
+DER-055,Traumatología,Preferente,Preferente para Traumatología: «Dolor lumbar con irradiación». Síntomas que limitan la vida diaria.,0.6
+DER-056,Otra,Preferente,Preferente para Otra: «dificultad leve para tragar». Cambios en la función endocrina.,0.9
+DER-057,Cardiología,Regular,Regular para Cardiología: «control de rutina». Control anual por antecedente familiar.,0.7
+DER-058,Gastroenterología,Regular,Regular para Gastroenterología: «Reflujo ocasional». Síntomas gastrointestinales estables.,0.7
+DER-059,Cardiología,Regular,Regular para Cardiología: «Control anual». Seguimiento regular de condición estable.,0.95
+DER-060,Dermatología,Urgente,Urgente para Dermatología: «Erupción extensa con fiebre alta». Síntomas de alarma en piel y mucosas.,0.95
+DER-061,Dermatología,Preferente,Preferente para Dermatología: «lunar que cambió de color». Cambios en la glándula mamaria.,0.6
+DER-062,Traumatología,Regular,Regular para Traumatología: «Molestia leve de codo». Síntomas leves sin alarma.,0.6
+DER-063,Cardiología,Regular,Regular para Cardiología: «Control anual». Seguimiento regular de condición estable.,0.95
+DER-064,Cardiología,Regular,Regular para Cardiología: «Solicita certificado». Control médico para certificación.,0.6
+DER-065,Traumatología,Preferente,Preferente para Traumatología: «Dolor de hombro persistente». Síntomas que limitan la vida diaria.,0.9
+DER-066,Salud mental,Preferente,Preferente para Salud mental: «Crisis de angustia cada semana». Síntomas que limitan la vida diaria.,0.9
+DER-067,Traumatología,Regular,Regular para Traumatología: «Esguince de tobillo». Lesión en proceso de curación.,0.7
+DER-068,Gastroenterología,Urgente,Urgente para Gastroenterología: «Deposiciones negras y mareos». Sangrado digestivo grave con síntomas.,0.95
+DER-069,Traumatología,Urgente,Urgente para Traumatología: «Fractura expuesta de tibia». Daño grave en horas o días.,0.95
+DER-070,Cardiología,Urgente,Urgente para Cardiología: «dolor torácico opresivo». Síntomas de riesgo vital.,0.95
+DER-071,Salud mental,Preferente,Preferente para Salud mental: «Ánimo bajo y poco sueño». Dificultades emocionales que afectan la vida diaria.,0.9
+DER-072,Dermatología,Regular,"Regular para Dermatología: «Control de dermatitis atópica estable con crema, sin brotes recientes». Tamizaje de condición estable.",0.95
+DER-073,Otra,Regular,Regular para Otra: «Evaluación de rinitis». Tamizaje para condición estable.,0.7
+DER-074,Traumatología,Regular,Regular para Traumatología: «Dolor de talón al caminar». Molestia persistente en pierna.,0.7
+DER-075,Traumatología,Regular,Regular para Traumatología: «Esguince de tobillo». Lesión en proceso de curación.,0.7
+DER-076,Traumatología,Preferente,Preferente para Traumatología: «bloqueo al caminar». Lesión de menisco con síntomas.,0.95
+DER-077,Cardiología,Urgente,Urgente para Cardiología: «dolor torácico opresivo». Síntomas de riesgo vital.,0.95
+DER-078,Cardiología,Revisión humana,Revisión humana: el modelo propone Urgente sin palabra de alarma reconocida. Texto: «Soplo cardíaco nuevo».,0.95
+DER-079,Otra,Revisión humana,Revisión humana: el modelo propone Urgente sin palabra de alarma reconocida. Texto: «mareos con zumbido en el oído izquierdo».,0.95
+DER-080,Gastroenterología,Regular,Regular para Gastroenterología: «solicita colonoscopía». Control preventivo de salud.,0.95
+DER-081,Traumatología,Regular,Regular para Traumatología: «Molestia leve de codo». Síntomas leves sin alarma.,0.6
+DER-082,Cardiología,Urgente,Urgente para Cardiología: «Desmayo súbito esta mañana con palpitaciones intensas». Síntomas de riesgo vital.,0.95
+DER-083,Traumatología,Regular,Regular para Traumatología: «Control posoperatorio». Seguimiento postoperatorio estable.,0.95
+DER-084,Traumatología,Urgente,Urgente para Traumatología: «Dificultad para controlar la orina». Síntomas de compromiso de esfínteres.,0.6
+DER-085,Salud mental,Preferente,Preferente para Salud mental: «Crisis de angustia cada semana». Síntomas que limitan la vida diaria.,0.9
+DER-086,Gastroenterología,Urgente,Urgente para Gastroenterología: «vómitos con sangre». Sangrado digestivo grave.,0.95
+DER-087,Gastroenterología,Preferente,Preferente para Gastroenterología: «Dolor abdominal recurrente». Síntomas persistentes que cambian.,0.9
+DER-088,Dermatología,Preferente,Preferente para Dermatología: «no responde al tratamiento tópico». Psoriasis persistente que limita la vida diaria.,0.9
+DER-089,Traumatología,Urgente,Urgente para Traumatología: «Dificultad para controlar la orina». Síntomas de compromiso de esfínteres.,0.6
+DER-090,Dermatología,Preferente,Preferente para Dermatología: «lunar que cambió de color». Cambios en la glándula mamaria.,0.6
+DER-091,Cardiología,Revisión humana,Revisión humana: el modelo propone Urgente sin palabra de alarma reconocida. Texto: «Soplo cardíaco nuevo».,0.95
+DER-092,Cardiología,Preferente,Preferente para Cardiología: «cifras de 170/100». Hipertensión resistente al tratamiento.,0.95
+DER-093,Traumatología,Regular,Regular para Traumatología: «Dolor de talón al caminar». Molestia persistente en pierna.,0.7
+DER-094,Dermatología,Revisión humana,Revisión humana: texto sin pistas claras y modelo poco seguro. Texto: «Verrugas en las manos».,0.7
+DER-095,Salud mental,Urgente,Urgente para Salud mental: «ideas de quitarse la vida». Ideas de suicidio con plan.,0.95
+DER-096,Traumatología,Preferente,Preferente para Traumatología: «Dolor lumbar con irradiación». Síntomas que limitan la vida diaria.,0.6
+DER-097,Traumatología,Regular,Regular para Traumatología: «Molestia leve de codo». Síntomas leves sin alarma.,0.6
+DER-098,Traumatología,Urgente,Urgente para Traumatología: «Dificultad para controlar la orina». Síntomas de compromiso de esfínteres.,0.6
+DER-099,Gastroenterología,Regular,Regular para Gastroenterología: «Reflujo ocasional». Síntomas gastrointestinales estables.,0.7
+DER-100,Cardiología,Preferente,Preferente para Cardiología: «palpitaciones frecuentes». Síntomas cardíacos que cambian rápido.,0.9
+DER-101,Traumatología,Regular,Regular para Traumatología: «Dolor de talón al caminar». Molestia persistente en pierna.,0.7
+DER-102,Otra,Regular,Regular para Otra: «Control anual». Seguimiento de condición estable.,0.6
+DER-103,Salud mental,Preferente,Preferente para Salud mental: «Ánimo bajo y poco sueño». Dificultades emocionales que afectan la vida diaria.,0.9
+DER-104,Dermatología,Preferente,Preferente para Dermatología: «no responde al tratamiento tópico». Psoriasis persistente que limita la vida diaria.,0.9
+DER-105,Cardiología,Preferente,Preferente para Cardiología: «cifras de 170/100». Hipertensión resistente al tratamiento.,0.95
+DER-106,Cardiología,Regular,Regular para Cardiología: «Solicita certificado». Control médico para certificación.,0.6
+DER-107,Traumatología,Preferente,Preferente para Traumatología: «Dolor de hombro persistente». Síntomas que limitan la vida diaria.,0.9
+DER-108,Dermatología,Regular,Regular para Dermatología: «evaluar tratamiento». Molestia estética sin alarma.,0.6
+DER-109,Dermatología,Preferente,Preferente para Dermatología: «lunar que cambió de color». Cambios en la glándula mamaria.,0.6
+DER-110,Gastroenterología,Preferente,Preferente para Gastroenterología: «Dificultad progresiva para tragar». Disfagia que limita la vida diaria.,0.9
+DER-111,Otra,Regular,Regular para Otra: «control de la vista». Tamizaje o certificado.,0.95
+DER-112,Otra,Regular,Regular para Otra: «Control anual». Seguimiento de condición estable.,0.6
+DER-113,Gastroenterología,Regular,Regular para Gastroenterología: «solicita colonoscopía». Control preventivo de salud.,0.95
+DER-114,Otra,Regular,Regular para Otra: «control de la vista». Tamizaje o certificado.,0.95
+DER-115,Cardiología,Preferente,Preferente para Cardiología: «palpitaciones frecuentes». Síntomas cardíacos persistentes.,0.9
+DER-116,Gastroenterología,Regular,Regular para Gastroenterología: «Reflujo ocasional». Síntomas gastrointestinales estables.,0.7
+DER-117,Gastroenterología,Regular,Regular para Gastroenterología: «Control de colon irritable». Tamizaje regular para condición estable.,0.95
+DER-118,Dermatología,Urgente,Urgente para Dermatología: «Erupción extensa con fiebre alta». Síntomas de alarma en piel y mucosas.,0.95
+DER-119,Traumatología,Regular,Regular para Traumatología: «Esguince de tobillo». Lesión en proceso de curación.,0.7
+DER-120,Cardiología,Preferente,Preferente para Cardiología: «cifras de 170/100». Hipertensión resistente al tratamiento.,0.95

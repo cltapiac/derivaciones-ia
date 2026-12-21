@@ -1,0 +1,485 @@
+{
+ "ec210027fe6c724865533dab70494eae9326d878723f67ba118a4e440f433e8f": {
+  "especialidad": "Cardiología",
+  "urgencia": "Regular",
+  "cita": "control de rutina",
+  "razon": "Control anual por antecedente familiar.",
+  "confianza": 0.7
+ },
+ "cec156308cf3363b0d4ca064584cfd8ee90b47efdd35eacc461daa262f629573": {
+  "especialidad": "Otra",
+  "urgencia": "Regular",
+  "cita": "Evaluación de rinitis",
+  "razon": "Tamizaje para condición estable.",
+  "confianza": 0.7
+ },
+ "3cf4d6f7f385bf1ed3e958cc87df7d213e17bac2aae8583e791543fcc49faa8c": {
+  "especialidad": "Salud mental",
+  "urgencia": "Regular",
+  "cita": "consulta por técnicas de manejo",
+  "razon": "Molestia emocional estable.",
+  "confianza": 0.7
+ },
+ "3e671c29f189eba1a5f11c7b7a360c92fb91039fd94c4d8fb179b17bff0cf170": {
+  "especialidad": "Traumatología",
+  "urgencia": "Regular",
+  "cita": "sin dolor y con buena movilidad",
+  "razon": "Control postoperatorio estable.",
+  "confianza": 0.95
+ },
+ "f149cc4f6ad9918c74ba4d0ee464b126259fd339cfb44f0ca1ee1181b459e3db": {
+  "especialidad": "Otra",
+  "urgencia": "Urgente",
+  "cita": "mareos con zumbido en el oído izquierdo",
+  "razon": "Síntomas de alarma en la audición.",
+  "confianza": 0.95
+ },
+ "ad55848d77fb5eaef40952e4ba133b21fbaf8c1e2bc1d8f46437d105afbc1225": {
+  "especialidad": "Gastroenterología",
+  "urgencia": "Urgente",
+  "cita": "vómitos con sangre",
+  "razon": "Sangrado digestivo grave.",
+  "confianza": 0.95
+ },
+ "5eab2b22b4703546e9d0df713ba56bf75f6d61b8fc4092cd204c30e9b8a0bcf2": {
+  "especialidad": "Gastroenterología",
+  "urgencia": "Preferente",
+  "cita": "Dificultad progresiva para tragar",
+  "razon": "Disfagia que limita la vida diaria.",
+  "confianza": 0.9
+ },
+ "2299953241667ac84726d0a54421156169a0ae5f7a92f8416a2009f665129b6a": {
+  "especialidad": "Cardiología",
+  "urgencia": "Regular",
+  "cita": "Control anual",
+  "razon": "Seguimiento regular de condición estable.",
+  "confianza": 0.95
+ },
+ "8b18accd73518177376987dc73495b83f38defc44167f50d50dfaaa5a1ab7d1e": {
+  "especialidad": "Dermatología",
+  "urgencia": "Regular",
+  "cita": "Verrugas en las manos",
+  "razon": "Molestias leves de piel.",
+  "confianza": 0.7
+ },
+ "1594d7a86308d3c6b3c5258a8215419032ddedae7b7694d14efe0f194c50a5d2": {
+  "especialidad": "Salud mental",
+  "urgencia": "Urgente",
+  "cita": "ideas de quitarse la vida",
+  "razon": "Ideas de suicidio con plan.",
+  "confianza": 0.95
+ },
+ "a6f27a94d7965b7720046eab6853f057e0aa02d5887eca1b74d2244367f9389c": {
+  "especialidad": "Salud mental",
+  "urgencia": "Regular",
+  "cita": "sin cambios recientes",
+  "razon": "Control estable de condición.",
+  "confianza": 0.95
+ },
+ "eca2ada56f50fa643918f7cc8b1dc624348c5f1aaef2f5c754084191b2504ed4": {
+  "especialidad": "Otra",
+  "urgencia": "Regular",
+  "cita": "Solicita certificado",
+  "razon": "Control médico para certificación.",
+  "confianza": 0.95
+ },
+ "c219e5f126e3ec90be60e652f492978fb806103f1686149dd07723a42baeaeee": {
+  "especialidad": "Traumatología",
+  "urgencia": "Urgente",
+  "cita": "Fractura expuesta de tibia",
+  "razon": "Daño grave en horas o días.",
+  "confianza": 0.95
+ },
+ "c28cc316c4dd8439ef83c64a6358fd72d60185b5b307648037cdd1a248da4886": {
+  "especialidad": "Traumatología",
+  "urgencia": "Preferente",
+  "cita": "Dolor de hombro persistente",
+  "razon": "Síntomas que limitan la vida diaria.",
+  "confianza": 0.9
+ },
+ "863feb0764d4f8b653a95c3b78a932ff908a76bb72c1b4bc894b2d210ef5b572": {
+  "especialidad": "Dermatología",
+  "urgencia": "Regular",
+  "cita": "Control estable",
+  "razon": "Tamizaje de condición estable.",
+  "confianza": 0.95
+ },
+ "a50ca71c28f350a6a46d3e99c97ac1b4d8018135ee395f2d6c1abf34026f3ab7": {
+  "especialidad": "Otra",
+  "urgencia": "Preferente",
+  "cita": "dificultad leve para tragar",
+  "razon": "Cambios en la función endocrina.",
+  "confianza": 0.9
+ },
+ "67018372a43a4a8231d7b34ed682eaf0f3ec4b3b6a7030babf6218fcbed91888": {
+  "especialidad": "Dermatología",
+  "urgencia": "Regular",
+  "cita": "evaluar tratamiento",
+  "razon": "Molestia estética sin alarma.",
+  "confianza": 0.6
+ },
+ "5bdc25296ca9b3e0997b3132ddadeee12952f856ecd48daf337b248aa916464c": {
+  "especialidad": "Dermatología",
+  "urgencia": "Urgente",
+  "cita": "Erupción extensa con fiebre alta",
+  "razon": "Síntomas de alarma en piel y mucosas.",
+  "confianza": 0.95
+ },
+ "6ae15dde1a00b26a31c27b7df95771bc8143af6d0fe24aa50a51316c8d3fe8d1": {
+  "especialidad": "Traumatología",
+  "urgencia": "Preferente",
+  "cita": "bloqueo al caminar",
+  "razon": "Lesión de menisco con síntomas.",
+  "confianza": 0.95
+ },
+ "4e420a6fc030057c9ebb63710c74100a3cfb4068f7f393fcb073de3a02d33931": {
+  "especialidad": "Gastroenterología",
+  "urgencia": "Regular",
+  "cita": "Control de colon irritable",
+  "razon": "Tamizaje regular para condición estable.",
+  "confianza": 0.95
+ },
+ "95ab74cebe711121b45df8a88362f8a70144d2e746f32943d89123d120355b0e": {
+  "especialidad": "Cardiología",
+  "urgencia": "Urgente",
+  "cita": "Desmayo súbito con palpitaciones",
+  "razon": "Síntomas de riesgo vital.",
+  "confianza": 0.95
+ },
+ "2a30f39a4eef805fc8cf12b550904ffdbd1d3519200a4b2b54ad795f2f9fcd3d": {
+  "especialidad": "Gastroenterología",
+  "urgencia": "Urgente",
+  "cita": "Deposiciones negras y mareos",
+  "razon": "Sangrado digestivo grave con síntomas.",
+  "confianza": 0.95
+ },
+ "ec337aace9c3ca202b549cbd2cefcfd812a9d6337eae3b13c923173babed625a": {
+  "especialidad": "Salud mental",
+  "urgencia": "Preferente",
+  "cita": "Ánimo bajo y poco sueño",
+  "razon": "Dificultades emocionales que afectan la vida diaria.",
+  "confianza": 0.9
+ },
+ "8b0d38262dea23d6ce5568cb3b8583516895243c7e4992b31fa3e43742ebd81a": {
+  "especialidad": "Salud mental",
+  "urgencia": "Preferente",
+  "cita": "Crisis de angustia cada semana",
+  "razon": "Síntomas que limitan la vida diaria.",
+  "confianza": 0.9
+ },
+ "db252a4d8fde983717befbb8ac17cb661d632a64c02774c728cf908fc49dd0d5": {
+  "especialidad": "Traumatología",
+  "urgencia": "Preferente",
+  "cita": "bloqueo al caminar",
+  "razon": "Lesión de menisco con síntomas.",
+  "confianza": 0.95
+ },
+ "5785978ea978528da56930d4878d7840e79179944ec01ed163a026e45a2b3e49": {
+  "especialidad": "Gastroenterología",
+  "urgencia": "Urgente",
+  "cita": "Deposiciones negras y mareos",
+  "razon": "Sangrado digestivo grave con síntomas.",
+  "confianza": 0.95
+ },
+ "94cd6a34f7ce949cccb6fad6b4ca72261f1ab7a0f75f9235fe745bff95076ed4": {
+  "especialidad": "Cardiología",
+  "urgencia": "Urgente",
+  "cita": "dolor torácico opresivo",
+  "razon": "Síntomas de riesgo vital.",
+  "confianza": 0.95
+ },
+ "cc23150c6f5e7289bc52e4f54a0f9275d889088369268838fb809073bab44ee0": {
+  "especialidad": "Traumatología",
+  "urgencia": "Regular",
+  "cita": "Control posoperatorio",
+  "razon": "Seguimiento postoperatorio estable.",
+  "confianza": 0.95
+ },
+ "fed217867700380ba472d64badff923cfe188bfad79335e3cc7bebb97bcdbcaf": {
+  "especialidad": "Dermatología",
+  "urgencia": "Preferente",
+  "cita": "no responde al tratamiento tópico",
+  "razon": "Psoriasis persistente que limita la vida diaria.",
+  "confianza": 0.9
+ },
+ "6f331191855953ce84e4ea156b6199138a12057a3ccad9edd54ab5c691df9e2f": {
+  "especialidad": "Gastroenterología",
+  "urgencia": "Regular",
+  "cita": "solicita colonoscopía",
+  "razon": "Control preventivo de salud.",
+  "confianza": 0.95
+ },
+ "9e2eaef4fabac99c0ef5ae6f6a9ce5df41c11ab8af19f4236c24bb9219c98950": {
+  "especialidad": "Otra",
+  "urgencia": "Regular",
+  "cita": "control de la vista",
+  "razon": "Tamizaje o certificado.",
+  "confianza": 0.95
+ },
+ "5d137a30adcec82760d7729bea4d0bdbef7998dcfa20f0687f8b8aa6e9e0a735": {
+  "especialidad": "Cardiología",
+  "urgencia": "Urgente",
+  "cita": "Soplo cardíaco nuevo",
+  "razon": "Signo de riesgo vital en el control.",
+  "confianza": 0.95
+ },
+ "af53c02fe318cb11e7c6007a6a6862507393013240fa5c00217ad25a9ad61310": {
+  "especialidad": "Cardiología",
+  "urgencia": "Preferente",
+  "cita": "palpitaciones frecuentes",
+  "razon": "Síntomas cardíacos persistentes.",
+  "confianza": 0.9
+ },
+ "45c31df581d5c4b8cbdc99d435006c80c17519dcbd2d6d667b9366358430372b": {
+  "especialidad": "Cardiología",
+  "urgencia": "Preferente",
+  "cita": "Dolor lumbar con irradiación",
+  "razon": "Síntomas que limitan la vida diaria.",
+  "confianza": 0.7
+ },
+ "df6a3119420cda706403c9ed85b06ac2aeadc6896504379065eb9ed971bba344": {
+  "especialidad": "Gastroenterología",
+  "urgencia": "Preferente",
+  "cita": "Dolor abdominal recurrente",
+  "razon": "Síntomas persistentes que cambian.",
+  "confianza": 0.9
+ },
+ "0a110a3f8dfbc7242a47cead08abb304214964767a5623699126a390a2eed60e": {
+  "especialidad": "Cardiología",
+  "urgencia": "Regular",
+  "cita": "Control anual",
+  "razon": "Seguimiento de condición estable.",
+  "confianza": 0.95
+ },
+ "aad65a338b5674901c680f15fb6ff777646a4d148f4f5a5c36d56eb04710c7ab": {
+  "especialidad": "Gastroenterología",
+  "urgencia": "Preferente",
+  "cita": "Dolor abdominal recurrente",
+  "razon": "Síntomas persistentes que cambian.",
+  "confianza": 0.9
+ },
+ "2d5b772d168420971536e9f520bdee49aa769bb56a60f68d7206bec5445b8776": {
+  "especialidad": "Gastroenterología",
+  "urgencia": "Regular",
+  "cita": "Reflujo ocasional",
+  "razon": "Síntomas gastrointestinales estables.",
+  "confianza": 0.7
+ },
+ "659db94b88e81dc051d95f6a1c4daafa17e93027e9f3d380e7300a57aef00622": {
+  "especialidad": "Otra",
+  "urgencia": "Preferente",
+  "cita": "lunar que cambió de color",
+  "razon": "Cambios en la glándula mamaria.",
+  "confianza": 0.7
+ },
+ "7dc0c936ea50a5c85ea01020f2c92aa3aa2f6755d317fa83a1c930a606f9bf9b": {
+  "especialidad": "Otra",
+  "urgencia": "Regular",
+  "cita": "Molestia leve de codo",
+  "razon": "Síntomas leves sin alarma.",
+  "confianza": 0.6
+ },
+ "f38093f74adfb4605b03be801988f283ade5ce70e8e3c9b304dd1b1c94f6e428": {
+  "especialidad": "Traumatología",
+  "urgencia": "Preferente",
+  "cita": "Dolor de hombro persistente",
+  "razon": "Síntomas que limitan la vida diaria.",
+  "confianza": 0.9
+ },
+ "6146f029a3903a451c78a2930f637b0cd5902db894e8bddd2c15552377c70386": {
+  "especialidad": "Traumatología",
+  "urgencia": "Regular",
+  "cita": "Esguince de tobillo",
+  "razon": "Lesión en proceso de curación.",
+  "confianza": 0.7
+ },
+ "5aa76a5170b6f61476695f3c2f61b44977627934224065203c48bd70c66331f5": {
+  "especialidad": "Traumatología",
+  "urgencia": "Regular",
+  "cita": "Dolor de talón al caminar",
+  "razon": "Molestia persistente en pierna.",
+  "confianza": 0.7
+ },
+ "0723988917b4c2e4557f308eca8d6727e9580ed0a1bbddd63ba8347cf91cb0ec": {
+  "especialidad": "Cardiología",
+  "urgencia": "Urgente",
+  "cita": "Desmayo súbito con palpitaciones",
+  "razon": "Síntomas de riesgo vital.",
+  "confianza": 0.95
+ },
+ "b7e1b9b83fe03e211fd622cd714ffc35bc31d812196c86c06e81eb183ab54707": {
+  "especialidad": "Cardiología",
+  "urgencia": "Urgente",
+  "cita": "Dificultad para controlar la orina",
+  "razon": "Síntomas de compromiso de esfínteres.",
+  "confianza": 0.95
+ },
+ "f35f7fd858fabfd7fcc31cd77241d3fe7ae8c9c8ef081e0a86746372cb76864f": {
+  "especialidad": "Cardiología",
+  "urgencia": "Preferente",
+  "cita": "cifras de 170/100",
+  "razon": "Hipertensión resistente al tratamiento.",
+  "confianza": 0.95
+ },
+ "f68c3c559269269d056350f3ca393071861e678db69d4d4d0dec843feeec7544": {
+  "especialidad": "Cardiología",
+  "urgencia": "Preferente",
+  "cita": "Dolor lumbar con irradiación",
+  "razon": "Síntomas que limitan la vida diaria.",
+  "confianza": 0.7
+ },
+ "d223502357164b803b27c103e1a266408041283d8cdd5e42ae823c85a8cdf67f": {
+  "especialidad": "Cardiología",
+  "urgencia": "Preferente",
+  "cita": "palpitaciones frecuentes",
+  "razon": "Síntomas cardíacos que cambian rápido.",
+  "confianza": 0.9
+ },
+ "7c2d8a0698a682f8d56b0f5aa208bf0e703b876a6066f7d644e8cef9b66a17bc": {
+  "especialidad": "Salud mental",
+  "urgencia": "Preferente",
+  "cita": "Ánimo bajo y poco sueño",
+  "razon": "Dificultades emocionales que afectan la vida diaria.",
+  "confianza": 0.9
+ },
+ "b50473aa0a03749612865ecffaa588c4dd7707e11bcb1262a6fa5327be6bbfb2": {
+  "especialidad": "Cardiología",
+  "urgencia": "Urgente",
+  "cita": "aprieta el pecho",
+  "razon": "Síntomas de riesgo vital.",
+  "confianza": 0.95
+ },
+ "7d895a63dcbb52e864f356b9ebdfdf424372bdffd41a3472287eaf19ea33d3ab": {
+  "especialidad": "Gastroenterología",
+  "urgencia": "Urgente",
+  "cita": "de color alquitrán",
+  "razon": "Sangrado digestivo con síntomas.",
+  "confianza": 0.95
+ },
+ "1168576d9882c9b458147eeb0d8603d1e57fb30b402d4a25e42ecabbca87c53c": {
+  "especialidad": "Salud mental",
+  "urgencia": "Urgente",
+  "cita": "ideas de suicidio con plan",
+  "razon": "Paciente con ideas de suicidio.",
+  "confianza": 0.95
+ },
+ "d26b0765ec0645fe08f5a27208ee9e004ac3a67b2dc7fd95300a4aa282cc9fec": {
+  "especialidad": "Traumatología",
+  "urgencia": "Urgente",
+  "cita": "hueso de la pierna asoma",
+  "razon": "Fractura expuesta con sangrado.",
+  "confianza": 0.95
+ },
+ "3da26b431065b134d9d27e989094107dc9d965ca92887053ecd8365c0f74ecde": {
+  "especialidad": "Dermatología",
+  "urgencia": "Preferente",
+  "cita": "se oscureció y se agrandó",
+  "razon": "Lesión de piel que cambia rápido.",
+  "confianza": 0.8
+ },
+ "634b73b4806c9b62d60a29ae44f408890295e609dcc4c6f069748444ddd89143": {
+  "especialidad": "Traumatología",
+  "urgencia": "Regular",
+  "cita": "se mantiene igual",
+  "razon": "Control estable de condición crónica.",
+  "confianza": 0.9
+ },
+ "7e192dff8de9a02efd49e7285b6c2abc7c7df18cfc43297b7fee7c03c8e6e1ac": {
+  "especialidad": "Cardiología",
+  "urgencia": "Regular",
+  "cita": "antecedente familiar de infarto",
+  "razon": "Control preventivo por historia familiar.",
+  "confianza": 0.7
+ },
+ "ecca955cb86653408edf19a116dcf09fa9b962811e12f0b50eb2e5c84cff26b4": {
+  "especialidad": "Gastroenterología",
+  "urgencia": "Regular",
+  "cita": "dolor abdominal leve ocasional",
+  "razon": "Molestia digestiva estable.",
+  "confianza": 0.7
+ },
+ "f5943087172158520f05700f36fd1f33d1b1865168a52c1dd670f770d32c2b18": {
+  "especialidad": "Salud mental",
+  "urgencia": "Preferente",
+  "cita": "Ánimo bajo hace tres meses",
+  "razon": "Dificultad para el trabajo sin riesgo vital.",
+  "confianza": 0.7
+ },
+ "d3f04a128760abaffabb0ae7a85a67329b6efc596d7207b84b40ec3d2e89657c": {
+  "especialidad": "Cardiología",
+  "urgencia": "Urgente",
+  "cita": "dolor torácico opresivo",
+  "razon": "Síntomas de riesgo vital.",
+  "confianza": 0.95
+ },
+ "0e2eae6b2db6437c96600099a34a315c3b431ea7da3efafa87b1fba407486afc": {
+  "especialidad": "Salud mental",
+  "urgencia": "Preferente",
+  "cita": "se siente mal",
+  "razon": "Síntomas subjetivos sin especificación.",
+  "confianza": 0.6
+ },
+ "f34b3d9e272e26938b20c3089d6bb1034f8fef4fb0cd8ad6806dc4e59b470903": {
+  "especialidad": "Salud mental",
+  "urgencia": "Preferente",
+  "cita": "Desmayo hace un mes",
+  "razon": "Síntomas de alarma en salud mental.",
+  "confianza": 0.9
+ },
+ "48b0c800837d3b1a747b45ccf8bdca67fe779952fb2737fe77d18b94d7717454": {
+  "especialidad": "Otra",
+  "urgencia": "Urgente",
+  "cita": "",
+  "razon": "No especifica la especialidad, pero es una emergencia.",
+  "confianza": 0.6
+ },
+ "8c012c4ff2a11873b7eff38e8ed7def1b75ab5e19257a64766442565e52c419e": {
+  "especialidad": "Otra",
+  "urgencia": "Regular",
+  "cita": "",
+  "razon": "Tamizaje o certificado.",
+  "confianza": 0.6
+ },
+ "2c07f24019fafc27384ab9f87912c77c235b43d851d888347d5c4438fe7fc86d": {
+  "especialidad": "Otra",
+  "urgencia": "Regular",
+  "cita": "",
+  "razon": "Control de condición estable.",
+  "confianza": 1.0
+ },
+ "8a8ec95febf4e97aa401578ff3c5054cb422dd4117a4440ff7dab09dd1bb93db": {
+  "especialidad": "Dermatología",
+  "urgencia": "Regular",
+  "cita": "evaluar tratamiento",
+  "razon": "Molestia leves sin alarma.",
+  "confianza": 0.6
+ },
+ "56bf1b91d22360582bfa74f685b7413788178814f8f4da9a2f5826fe44c74207": {
+  "especialidad": "Traumatología",
+  "urgencia": "Preferente",
+  "cita": "dolor de hombro que no mejora",
+  "razon": "Dolor persistente sin respuesta al tratamiento.",
+  "confianza": 0.95
+ },
+ "632fe84cacbe9836cd40814b72d688e89fd6deab30ef00b1aab9d5be36005e48": {
+  "especialidad": "Otra",
+  "urgencia": "Regular",
+  "cita": "",
+  "razon": "Control anual de diabetes estable.",
+  "confianza": 0.95
+ },
+ "3eccab280a9931edbd7f7a7c2dc12fde89b4fcea6e7947039b79fa092bf5eb41": {
+  "especialidad": "Otra",
+  "urgencia": "Preferente",
+  "cita": "Visión borrosa progresiva",
+  "razon": "Cambios visuales que limitan la vida diaria.",
+  "confianza": 0.9
+ },
+ "9b7acf73eb252dd723fc0b408b414c4329122b8cef2a130e7cdfb067de41a7c6": {
+  "especialidad": "Gastroenterología",
+  "urgencia": "Urgente",
+  "cita": "vómitos con sangre fresca",
+  "razon": "Sangrado digestivo con síntomas.",
+  "confianza": 0.95
+ }
+}
