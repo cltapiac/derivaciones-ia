@@ -91,11 +91,11 @@ Incluyen paráfrasis sin la palabra típica («le aprieta el pecho», «heces co
 | Urgencia exacta en el resto (de 9) | 6 | 9 | 7 (2 a revisión) |
 | Especialidad exacta (de 17 no vacíos) | 12 | 15 | **16** |
 
-**Conclusión:** la regla simple es perfecta en lo que ya conoce, pero frente a textos nuevos deja pasar **4 Urgentes como Regular**: es el error más grave. El modelo reconoce las paráfrasis, pero solo se equivoca en especialidades obvias (dolor lumbar → Cardiología en 6 de las 120) y nunca manda nada a revisión. El componente combina ambos: **0 Urgentes perdidas en los tres conjuntos**, a cambio de enviar a revisión humana un 8 % de las derivaciones del paquete.
+**Conclusión:** la regla simple es perfecta en lo que ya conoce, pero frente a textos nuevos deja pasar **4 Urgentes como Regular**: es el error más grave. El modelo reconoce las paráfrasis, pero se equivoca en especialidades obvias (dolor lumbar → Cardiología en 6 de las 120) y nunca manda nada a revisión. El componente combina ambos: **0 Urgentes perdidas en los tres conjuntos**, a cambio de enviar a revisión humana un 8 % de las derivaciones del paquete.
 
 ### Errores explicados
 
-1. **PRO-07: negación en lista** — «Niega dolor torácico, desmayos o palpitaciones…» (Regular). La regla corta la negación en la primera coma, así que «desmayos» queda como alarma no negada. El modelo dice Regular, la capa ve el desacuerdo y la manda a **revisión humana**. Es un resultado seguro, pero ocupa tiempo de un médico. *Qué cambiaría:* extender el alcance de «niega / no presenta» hasta el `;` o el punto, y probar con más listas negadas. Lo dejé sin corregir a propósito: ajustar la regla mirando los casos propios los contaminaría como prueba.
+1. **PRO-07: negación en lista** — «Niega dolor torácico, desmayos o palpitaciones…» (Regular). La regla corta la negación en la primera coma, así que «desmayos» queda como alarma no negada. El modelo dice Regular, la capa ve el desacuerdo y la manda a **revisión humana**. Es un resultado seguro, pero ocupa tiempo de un médico. *Qué cambiaría:* extender el alcance de «niega / no presenta» hasta el `;` o el punto, y probar con más listas negadas. Lo dejé sin corregir a propósito, para no seguir ajustando con los casos propios (ya hubo una iteración, ver Límites).
 2. **DER-046: soplo cardíaco nuevo** (real: Preferente). El modelo propone **Urgente**, probablemente por «nuevo» y «cardíaco», aunque el texto dice «sin síntomas». Como la regla no ve alarma, va a **revisión humana**. Lo mismo pasa con DER-038 (mareos con pérdida de audición). *Qué cambiaría:* agregar al prompt un ejemplo de hallazgo nuevo sin síntomas → Preferente, y medir si baja la sobre-urgencia sin perder Urgentes.
 3. **DER-089 / DER-096: dolor lumbar → Cardiología** (solo el modelo). El modelo de 8B confunde especialidades en textos de columna, quizá por «pérdida de fuerza». La capa lo corrige porque la regla tiene evidencia clara («lumbar» → Traumatología). *Qué cambiaría:* probar un modelo más capaz y dar la especialidad como lista con descripciones en el prompt.
 4. **Extra · PRO-09: «le impide trabajar»** (Preferente). La regla no conoce esa expresión, el modelo acierta pero con confianza media, y va a revisión. Es un ejemplo de que la regla necesita sinónimos («impide» ≈ «limita»).
@@ -117,13 +117,18 @@ Incluyen paráfrasis sin la palabra típica («le aprieta el pecho», «heces co
 ## Límites
 
 - **Pocos datos:** 40 etiquetadas (8 Urgentes); cada Urgente vale 12,5 puntos de recall. Los porcentajes tienen mucha incertidumbre.
-- **Sobreajuste de la regla** a este paquete (ver arriba). Los casos propios son 20 y los escribí yo: son una prueba de humo, no una validación.
+- **Sobreajuste de la regla** a este paquete (ver arriba). Los casos propios son 20 y los redactó el asistente de IA que también escribió el código: son una prueba de humo, no una validación independiente.
 - **Confianza del modelo poco calibrada:** `llama3:8b` responde casi siempre 0,6, 0,7, 0,9 o 0,95. Se usa como señal gruesa, no como probabilidad.
 - **Ajustes posteriores a mirar los casos propios:** hice una iteración que (a) hace que la regla mande en la especialidad cuando tiene evidencia clara, (b) envía a revisión los textos sin motivo clínico y (c) cambia «espalda» por «dolor de espalda». Los resultados de los casos propios ya incluyen esos ajustes.
 - La guía de urgencia es un ejemplo del desafío, **no un criterio clínico**. El componente no reemplaza a la gestora ni al médico revisor.
 
 ## Uso de IA en este trabajo
 
-Lo desarrollé con ayuda de un asistente de IA (Claude Code), que usé para el análisis descriptivo, para escribir el código y las pruebas, y para redactar este README. Revisé las decisiones de diseño: capa de seguridad, métrica, no ajustar la regla con los casos propios y uso de un modelo local por privacidad. Todos los números salen de los notebooks y pruebas incluidos.
+Lo desarrollé con ayuda de un asistente de IA (Claude Code).
 
-**Horas aproximadas:** _completar_.
+- **Qué hizo la IA:** el análisis descriptivo, la propuesta de plan, el código, las pruebas, los 20 casos propios y la redacción de este README.
+- **Qué hice yo:** elegí el problema y dirigí el trabajo; revisé el plan, el README, el código y las decisiones de diseño (capa de seguridad, métrica, modelo local por privacidad); ejecuté el componente y comprobé los resultados.
+
+Los números salen de los notebooks y las pruebas incluidos.
+
+**Horas aproximadas:** 4.
